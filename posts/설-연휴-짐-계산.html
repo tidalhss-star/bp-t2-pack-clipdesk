@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>설 4일·9일 짐 계산: 기내용 20인치 하나로 되는가, 무게가 먼저 걸리는 이유</title>
+<meta name="description" content="설 연휴 4일 일정은 기내용 20인치로 가능할 수 있지만 9일 일정과 겨울옷, 쇼핑 짐이 붙으면 무게가 먼저 걸립니다. 55×40×20cm와 LCC 7kg·대한항공 10kg 기준으로 일정별 짐 무게를 계산했습니다.">
+  <link rel="canonical" href="https://pack.clipdesk.shop/posts/설-연휴-짐-계산.html">
+  
+  <link rel="icon" type="image/svg+xml" href="../favicon.svg">
+  <style>
+        /* CSS Reset & Variables */
+        :root {
+            --primary: #23201c;
+            --secondary: #fbfbf9;
+            --accent: #347dc5;
+            --accent-light: rgba(52, 125, 197, 0.18);
+            --border-color: rgba(35, 32, 28, 0.15);
+            --font-serif: 'Nanum Myeongjo', 'Noto Serif KR', serif;
+            --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-color: var(--secondary);
+            color: var(--primary);
+            font-family: var(--font-serif);
+            line-height: 1.8;
+            padding: 0 48px;
+            font-size: 1.05rem;
+            letter-spacing: -0.01em;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* Semantic Marker Hidden Style */
+        .v-side-90ti-marker {
+            display: none !important;
+            visibility: hidden;
+            width: 0;
+            height: 0;
+        }
+
+        /* Header Style (Status Bar) */
+        .v-img-dq1i-bar {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 16px 0;
+            border-bottom: 2px solid var(--primary);
+            font-family: var(--font-sans);
+            font-size: 0.75rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+        }
+
+        /* Title Block */
+        .t-box-bjlv-block {
+            padding: 80px 0 48px 0;
+            border-bottom: 1px solid var(--primary);
+        }
+
+        .v-side-630i-title {
+            font-size: 3.5rem;
+            font-weight: 800;
+            line-height: 1.1;
+            letter-spacing: -0.03em;
+            margin-bottom: 16px;
+            font-family: var(--font-serif);
+        }
+
+        .k-body-k11v-title {
+            font-size: 1.15rem;
+            font-family: var(--font-sans);
+            color: #555;
+            font-weight: 400;
+            max-width: 800px;
+        }
+
+        /* Main Grid Layout (Date Journal DNA) */
+        .v-side-630i-content {
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .q-grid-eyvz {
+            display: grid;
+            grid-template-columns: 8rem 1fr;
+            gap: 48px;
+            padding: 64px 0;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        /* Left Column: Date & Metadata (Grotesque Style) */
+        .q-grid-eyvz-meta {
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            font-weight: 700;
+            letter-spacing: 0.05em;
+            color: var(--primary);
+            padding-top: 6px;
+        }
+
+        .q-grid-eyvz-meta span {
+            display: block;
+            margin-bottom: 4px;
+            color: #888;
+        }
+
+        .q-grid-eyvz-meta .k-img-xmm3-highlight {
+            font-size: 1.1rem;
+            color: var(--primary);
+            font-weight: 800;
+        }
+
+        /* Right Column: Content Body (Serif Style) */
+        .q-grid-eyvz-body {
+            max-width: 780px;
+        }
+
+        .q-grid-eyvz-body h2 {
+            font-size: 1.8rem;
+            font-weight: 700;
+            line-height: 1.3;
+            margin-bottom: 24px;
+            letter-spacing: -0.02em;
+        }
+
+        .q-grid-eyvz-body p {
+            margin-bottom: 24px;
+            color: #2c2924;
+            text-align: justify;
+        }
+
+        /* Highlighter Underline */
+        .t-body-qcez {
+            background: linear-gradient(transparent 62%, var(--accent-light) 62%);
+            font-weight: 700;
+            padding: 0 2px;
+        }
+
+        /* Table Design (Precision Data) */
+        .m-side-rcur-table-wrapper {
+            margin: 32px 0;
+            overflow-x: auto;
+        }
+
+        .m-side-rcur-table {
+            width: 100%;
+            border-collapse: collapse;
+            font-family: var(--font-sans);
+            font-size: 0.85rem;
+            text-align: left;
+        }
+
+        .m-side-rcur-table th {
+            border-bottom: 2px solid var(--primary);
+            padding: 12px 8px;
+            font-weight: 700;
+            text-transform: uppercase;
+            color: #555;
+        }
+
+        .m-side-rcur-table td {
+            border-bottom: 1px solid var(--border-color);
+            padding: 12px 8px;
+            font-variant-numeric: tabular-nums;
+        }
+
+        .m-side-rcur-table tr:hover {
+            background-color: rgba(35, 32, 28, 0.02);
+        }
+
+        /* Quiet Blockquote (Rhythm Breaker) */
+        .v-list-9kog-quote {
+            grid-column: 1 / -1;
+            padding: 80px 10% !important;
+            text-align: center;
+            border-bottom: 1px solid var(--border-color);
+        }
+
+        .v-list-9kog-quote blockquote {
+            font-size: 1.6rem;
+            font-style: italic;
+            line-height: 1.6;
+            color: var(--accent);
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .v-list-9kog-quote cite {
+            display: block;
+            margin-top: 16px;
+            font-size: 0.85rem;
+            font-family: var(--font-sans);
+            font-style: normal;
+            letter-spacing: 0.1em;
+            color: #777;
+            text-transform: uppercase;
+        }
+
+        /* FAQ Section styling inside the Date Journal grid */
+        .t-item-rljr-list {
+            margin-top: 24px;
+        }
+
+        .t-item-rljr-item {
+            margin-bottom: 32px;
+        }
+
+        .t-item-rljr-question {
+            font-size: 1.15rem;
+            font-weight: 700;
+            margin-bottom: 12px;
+            color: var(--primary);
+            font-family: var(--font-serif);
+        }
+
+        .t-item-rljr-answer {
+            color: #4a453f;
+            line-height: 1.7;
+        }
+
+        /* Author Bio Block */
+        .x-main-jsm5-section {
+            padding: 48px 0;
+            border-bottom: 1px solid var(--primary);
+            font-family: var(--font-sans);
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            max-width: 780px;
+            margin-left: auto;
+        }
+
+        .x-main-jsm5-title {
+            font-size: 0.8rem;
+            font-weight: 700;
+            letter-spacing: 0.1em;
+            text-transform: uppercase;
+            color: var(--accent);
+        }
+
+        .x-main-jsm5-name {
+            font-size: 1.2rem;
+            font-weight: 800;
+            color: var(--primary);
+        }
+
+        .x-main-jsm5-desc {
+            font-family: var(--font-serif);
+            font-size: 0.95rem;
+            color: #555;
+            line-height: 1.6;
+        }
+
+        /* Footer */
+        footer {
+            padding: 48px 0;
+            font-family: var(--font-sans);
+            font-size: 0.75rem;
+            letter-spacing: 0.05em;
+            color: #888;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        /* Floating Dot Navigation (Retro Neo-Brut element) */
+        .k-main-mp1f-nav {
+            position: fixed;
+            right: 24px;
+            bottom: 24px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            z-index: 100;
+        }
+
+        .k-main-mp1f {
+            width: 10px;
+            height: 10px;
+            border-radius: 50%;
+            background-color: rgba(35, 32, 28, 0.3);
+            border: 1px solid var(--primary);
+            transition: all 0.3s ease;
+            cursor: pointer;
+        }
+
+        .k-main-mp1f:hover,
+        .k-main-mp1f.active {
+            background-color: var(--accent);
+            transform: scale(1.2);
+        }
+
+        /* Responsive Design */
+        @media (max-width: 768px) {
+            body {
+                padding: 0 20px;
+            }
+
+            .v-side-630i-title {
+                font-size: 2.2rem;
+            }
+
+            .q-grid-eyvz {
+                grid-template-columns: 1fr;
+                gap: 16px;
+                padding: 40px 0;
+            }
+
+            .q-grid-eyvz-meta {
+                border-bottom: 1px dashed var(--border-color);
+                padding-bottom: 12px;
+            }
+
+            .v-list-9kog-quote {
+                padding: 40px 5% !important;
+            }
+
+            .v-list-9kog-quote blockquote {
+                font-size: 1.25rem;
+            }
+
+            footer {
+                flex-direction: column;
+                gap: 16px;
+                text-align: center;
+            }
+        }
+    </style>
+  <meta property="og:url" content="https://pack.clipdesk.shop/posts/설-연휴-짐-계산.html">
+  <meta property="og:title" content="설 4일·9일 짐 계산: 기내용 20인치 하나로 되는가, 무게가 먼저 걸리는 이유">
+  <meta property="og:description" content="설 연휴 4일 일정은 기내용 20인치로 가능할 수 있지만 9일 일정과 겨울옷, 쇼핑 짐이 붙으면 무게가 먼저 걸립니다. 55×40×20cm와 LCC 7kg·대한항공 10kg 기준으로 일정별 짐 무게를 계산했습니다.">
+  <meta property="og:type" content="website">
+  <meta name="twitter:card" content="summary">
+<style>.content-guide{max-width:760px;margin:0 auto;padding:clamp(18px,4vw,48px);text-align:left;line-height:1.75;overflow-wrap:anywhere}.content-guide h1{font-size:clamp(1.7rem,5vw,2.45rem);line-height:1.22;margin:1rem 0}.content-guide h2{font-size:clamp(1.18rem,3vw,1.52rem);margin:1.8rem 0 .65rem}.content-guide p,.content-guide li{margin:.6rem 0}.content-guide ul,.content-guide ol{padding-inline-start:1.4rem}.content-guide blockquote{border-inline-start:3px solid currentColor;padding-inline-start:1em;margin:1em 0}.guide-nav{display:flex;flex-wrap:wrap;gap:.8em;margin-bottom:1rem}.guide-nav a{text-decoration:underline;color:inherit}</style>
+<style id="bpaas-reading-nav-style">.bpaas-reading-nav,.bpaas-buying-guides{width:min(100% - 28px,72rem);margin:16px auto;padding:14px 16px;border:1px solid #d5dce1;border-radius:12px;color:#182229;background:#fbfaf7;box-sizing:border-box;font:600 15px/1.5 system-ui,sans-serif}.bpaas-reading-nav{display:flex;flex-wrap:wrap;gap:7px 18px;align-items:center}.bpaas-reading-nav a,.bpaas-buying-guides a{color:#245f4a!important;text-decoration:underline;text-underline-offset:.16em}.bpaas-reading-nav a:focus-visible,.bpaas-buying-guides a:focus-visible{outline:2px solid currentColor;outline-offset:4px}.bpaas-buying-guides h2{color:#182229;margin:0 0 7px;font:700 clamp(1.15rem,4vw,1.55rem)/1.25 system-ui,sans-serif}.bpaas-buying-guides ul{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:5px 20px;margin:0;padding-left:1.25em}.bpaas-buying-guides a{display:inline-block;padding:4px 0}.bpaas-reading-nav a{display:inline-flex;align-items:center;min-height:34px}</style><script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "Article", "@id": "https://pack.clipdesk.shop/posts/설-연휴-짐-계산.html#article", "headline": "설 4일·9일 짐 계산: 기내용 20인치 하나로 되는가, 무게가 먼저 걸리는 이유", "description": "설 연휴 4일 일정은 기내용 20인치로 가능할 수 있지만 9일 일정과 겨울옷, 쇼핑 짐이 붙으면 무게가 먼저 걸립니다. 55×40×20cm와 LCC 7kg·대한항공 10kg 기준으로 일정별 짐 무게를 계산했습니다.", "url": "https://pack.clipdesk.shop/posts/설-연휴-짐-계산.html", "inLanguage": "ko-KR", "dateModified": "2026-12-26", "author": {"@type": "Organization", "name": "캐리어 규격·교체 노트", "url": "https://pack.clipdesk.shop"}, "publisher": {"@type": "Organization", "name": "캐리어 규격·교체 노트", "url": "https://pack.clipdesk.shop"}, "mainEntityOfPage": "https://pack.clipdesk.shop/posts/설-연휴-짐-계산.html"}, {"@type": "FAQPage", "@id": "https://pack.clipdesk.shop/posts/설-연휴-짐-계산.html#faq", "mainEntity": [{"@type": "Question", "name": "설 4일 일정이면 기내용 20인치 하나로 되나요?", "acceptedAnswer": {"@type": "Answer", "text": "될 수 있습니다. 다만 빈 캐리어 무게와 겨울옷, 돌아올 때 선물·쇼핑 짐을 더한 총 무게가 항공사 한도(LCC 7kg, 대한항공 10kg 등, 2026-12-26 확인) 안에 들어야 하고, 치수도 55×40×20cm 기준을 만족해야 합니다."}}, {"@type": "Question", "name": "압축백을 쓰면 무게 초과도 해결되나요?", "acceptedAnswer": {"@type": "Answer", "text": "아닙니다. 압축백은 부피만 줄이고 무게는 그대로입니다. 무게가 한도에 붙어 있으면 여벌을 줄이거나 위탁을 추가하는 쪽이 먼저입니다."}}]}]}</script>
+<style data-post-index-reader-style="true">
+div[data-post-index-navigation="true"] { display:block !important; visibility:visible !important; position:fixed; right:16px; bottom:16px; z-index:1001; max-width:calc(100% - 32px); padding:0; text-align:right; }
+div[data-post-index-navigation="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:8px 14px; border:1px solid currentColor; border-radius:6px; background:Canvas; color:CanvasText; text-decoration:none; }
+nav.pager, nav.post-pager, nav[data-site-documents="true"] { display:flex !important; visibility:visible !important; flex-wrap:wrap; gap:12px; padding:16px 0; }
+nav.pager a, nav.post-pager a, nav[data-site-documents="true"] a { display:inline-flex !important; visibility:visible !important; align-items:center; padding:6px 10px; color:inherit; }
+:where(main, article, .content) :where(img), :where(body) > :where(img) { max-width:100%; height:auto; }
+</style></head>
+<body>
+  <div class="container">
+    <header class="v-img-dq1i-bar">
+        <div>PACK.CLIPDESK.SHOP</div>
+        <div>SEOUL — BLOG</div>
+        <div>ENTRIES: 05</div>
+    </header>
+    <main><nav aria-label="사이트 주요 메뉴" class="bpaas-reading-nav"><a href="/">홈</a><a href="/#guides">구매 가이드</a><a href="/posts.html">전체 글</a><a href="/contact.html">문의</a></nav><article class="content-guide">
+<h1>설 4일·9일 짐 계산: 기내용 20인치 하나로 되는가, 무게가 먼저 걸리는 이유</h1>
+<p class="affiliate-disclosure">이 포스팅은 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.</p>
+<p>설 4일 일정은 기내용 20인치 하나로 될 수 있지만, 9일 일정은 겨울옷과 돌아올 때 짐까지 넣으면 무게가 먼저 걸립니다. 기내 기준은 대표적으로 55×40×20cm, 무게는 LCC 7kg과 대한항공 10kg처럼 항공사마다 다릅니다(2026-12-26 확인). 압축백은 부피를 줄여도 무게는 줄이지 못하므로, 일정 길이보다 총 무게부터 계산하세요.</p>
+<figure><svg style="max-width:100%;height:auto;display:block;margin:16px 0" viewBox="0 0 640 180" role="img" aria-label="기내용 캐리어 무게 계산 도식: 빈 캐리어와 겨울옷, 세면도구, 쇼핑 짐을 더한 총 무게를 LCC 7킬로그램과 대한항공 10킬로그램 한도와 비교"><rect x="10" y="10" width="620" height="160" fill="#f4f1ea"/><text x="24" y="40" font-size="16" fill="#222">총 무게 = 빈 캐리어 + 옷 + 세면·전자기기 + 돌아올 때 짐</text><rect x="24" y="62" width="350" height="22" fill="#b5542d"/><text x="384" y="79" font-size="15" fill="#222">LCC 7kg 한도</text><rect x="24" y="100" width="500" height="22" fill="#4a7c59"/><text x="24" y="150" font-size="15" fill="#222">대한항공 10kg 한도 — 같은 짐도 항공사에 따라 판정이 갈립니다</text></svg><figcaption>기내용 짐 무게 계산 도식. 한도는 항공사·운임마다 다르니 예약 안내를 확인하세요.</figcaption></figure>
+<h2>설 4일과 9일, 짐 무게는 얼마나 차이 나나요?</h2>
+<p>아래는 실제 상품 무게가 아니라 계산 방법을 보여주는 가정 예시입니다. 빈 캐리어 3kg, 겨울옷 한 벌 세트 0.8kg, 세면도구·충전기·상비약 합쳐 1kg으로 둔 예시이므로, 자기 캐리어와 옷 무게를 재서 숫자를 바꿔 넣으세요.</p>
+<table><caption>설 일정별 기내용 짐 무게 가정 예시와 7kg·10kg 한도 비교</caption><thead><tr><th>일정</th><th>가정 예시 구성</th><th>총 무게 예시</th><th>판정</th></tr></thead><tbody>
+<tr><td>4일, 여벌 3세트</td><td>빈 캐리어 3kg + 옷 2.4kg + 세면·전자 1kg</td><td>6.4kg</td><td>7kg 한도 안, 쇼핑 짐이 붙으면 바로 초과 가능</td></tr>
+<tr><td>4일, 여벌 3세트 + 선물·쇼핑 2kg</td><td>위 구성 + 2kg</td><td>8.4kg</td><td>7kg 한도 초과, 10kg 한도 안</td></tr>
+<tr><td>9일, 여벌 5세트와 세탁 1회 가정</td><td>빈 캐리어 3kg + 옷 4kg + 세면·전자 1kg</td><td>8kg</td><td>7kg 한도 초과, 10kg 한도라도 여유가 적음</td></tr>
+<tr><td>9일, 여벌 8세트</td><td>빈 캐리어 3kg + 옷 6.4kg + 세면·전자 1kg</td><td>10.4kg</td><td>10kg 한도도 초과, 위탁이 현실적</td></tr>
+</tbody></table>
+<p>핵심은 일정이 길어질수록 옷 무게가 선형으로 늘고, 겨울옷은 부피보다 무게가 먼저 한도를 먹는다는 점입니다. 현지 세탁을 한 번 넣으면 여벌을 줄일 수 있지만, 세탁이 안 되는 일정이면 9일은 위탁수하물을 전제로 잡는 편이 안전합니다. 위탁 규격 자체는 <a href="/posts/설연휴-캐리어-위탁수하물-규격.html">설 연휴 9일, 기내용 캐리어로 버틸 수 있을까 — 위탁 규격부터 재세요</a>에서 확인하세요.</p>
+<h2>압축백을 쓰면 기내용으로 해결되나요?</h2>
+<p>압축백은 부피 문제를 풀 뿐 무게 문제를 풀지 못합니다. 패딩과 니트처럼 공기가 많은 옷은 두께가 줄어서 55×40×20cm 안에 들어가기 쉬워지지만, 저울 숫자는 그대로입니다. 오히려 압축해서 더 넣게 되면 무게 초과가 더 빨라집니다. 정장·셔츠처럼 구김이 남는 옷, 압축 뒤 두께가 캐리어 깊이를 넘는 경우, 돌아오는 길에 압축을 다시 할 수 없는 경우도 단점입니다.</p>
+<ul>
+<li>부피가 문제이고 무게 여유가 1kg 이상이면 압축백이 도움이 됩니다.</li>
+<li>무게가 한도에 붙어 있으면 압축백보다 여벌 줄이기, 입고 타기, 위탁 추가가 먼저입니다.</li>
+<li>외투를 입고 타면 캐리어 무게는 줄지만, 동남아처럼 더운 목적지에서는 도착 뒤 외투 보관 문제가 생깁니다.</li>
+</ul>
+<h2>기내용 20인치를 사기 전에 무엇을 재야 하나요?</h2>
+<table><caption>기내용 캐리어 구매 전 확인 기준</caption><thead><tr><th>확인 항목</th><th>기준</th><th>놓치면 생기는 일</th></tr></thead><tbody>
+<tr><td>세 변 치수</td><td>바퀴·손잡이 포함 55×40×20cm 또는 항공사 기준</td><td>20인치 표기여도 두께 때문에 반입이 막힘</td></tr>
+<tr><td>빈 캐리어 무게</td><td>한도에서 빼고 남는 무게로 계산</td><td>짐을 넣기 전에 이미 한도의 절반을 씀</td></tr>
+<tr><td>항공사 무게 한도</td><td>LCC 7kg, 대한항공 10kg 등 예약 운임 기준 (2026-12-26 확인)</td><td>갈 때와 올 때 항공사가 다르면 판정이 갈림</td></tr>
+<tr><td>돌아올 때 짐</td><td>선물·쇼핑 예상 무게를 미리 더함</td><td>공항에서 위탁 추가 요금이 붙음</td></tr>
+</tbody></table>
+<p>항공사별 크기·무게 기준표 자체는 <a href="/posts/기내-반입-규격.html">20인치라고 기내에 실리는 건 아닙니다 — 두께부터 재세요</a>에 정리돼 있습니다. 이 글은 규격표가 아니라 일정 길이로 짐 무게를 계산하는 각도라, 두 글을 같이 보면 구매와 짐 싸기가 한 번에 정리됩니다. 기준은 바뀔 수 있으니 출발 전에 예약한 항공사의 안내를 다시 확인하세요.</p>
+<h2>단점과 맞지 않는 경우</h2>
+<p>기내용 하나로 버티는 방식은 쇼핑 계획이 많거나, 선물 짐이 크거나, 세탁이 안 되는 9일 일정에는 맞지 않습니다. 공항에서 무게를 재다 위탁으로 돌리면 미리 산 위탁보다 비싸질 수 있고, 액체류 제한까지 겹치면 짐을 다시 싸야 합니다. 반대로 4일 일정에 여벌을 줄이고 돌아올 짐이 적다면 위탁을 사는 돈이 아까울 수 있으니, 일정과 무게 계산이 먼저입니다. 직접 여행 후기가 아니라 규격 기준과 가정 예시로 계산한 정리입니다.</p>
+<h2>자주 묻는 질문</h2>
+<h3>설 4일 일정이면 기내용 20인치 하나로 되나요?</h3>
+<p>될 수 있습니다. 다만 빈 캐리어 무게와 겨울옷, 돌아올 때 선물·쇼핑 짐을 더한 총 무게가 항공사 한도(LCC 7kg, 대한항공 10kg 등, 2026-12-26 확인) 안에 들어야 하고, 치수도 55×40×20cm 기준을 만족해야 합니다.</p>
+<h3>압축백을 쓰면 무게 초과도 해결되나요?</h3>
+<p>아닙니다. 압축백은 부피만 줄이고 무게는 그대로입니다. 무게가 한도에 붙어 있으면 여벌을 줄이거나 위탁을 추가하는 쪽이 먼저입니다.</p>
+<h2>관련 글</h2>
+<p><a href="/posts/기내-반입-규격.html">20인치라고 기내에 실리는 건 아닙니다 — 두께부터 재세요</a>, <a href="/posts/설연휴-캐리어-위탁수하물-규격.html">설 연휴 9일, 기내용 캐리어로 버틸 수 있을까 — 위탁 규격부터 재세요</a></p>
+</article>    <nav class="post-pager" aria-label="글 이동">
+      <a class="post-pager__prev" href="기내-반입-규격.html">← 20인치라고 기내에 실리는 건 아닙니다 — 두께부터 재세요</a>
+      <a class="post-pager__next" href="설연휴-캐리어-위탁수하물-규격.html">설 연휴 9일, 기내용 캐리어로 버틸 수 있을까 — 위탁 규격부터 재세요 →</a>
+    </nav>
+    </main>
+  </div>
+</body>
+</html>

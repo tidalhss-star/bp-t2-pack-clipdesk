@@ -7,7 +7,7 @@
   </url>
   <url>
     <loc>https://pack.clipdesk.shop/</loc>
-    <lastmod>2026-08-12</lastmod>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
@@ -18,11 +18,19 @@
   </url>
   <url>
     <loc>https://pack.clipdesk.shop/posts/기내-반입-규격.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+  </url>
+  <url>
+    <loc>https://pack.clipdesk.shop/posts/설-연휴-짐-계산.html</loc>
+    <lastmod>2026-12-26</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
     <loc>https://pack.clipdesk.shop/posts/설연휴-캐리어-위탁수하물-규격.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -43,6 +51,7 @@
   </url>
   <url>
     <loc>https://pack.clipdesk.shop/posts/캐리어-바퀴-소음-교체.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
@@ -63,6 +72,7 @@
   </url>
   <url>
     <loc>https://pack.clipdesk.shop/posts/캐리어-지퍼-잠금.html</loc>
+    <lastmod>2026-12-22</lastmod>
     <changefreq>weekly</changefreq>
     <priority>0.6</priority>
   </url>
